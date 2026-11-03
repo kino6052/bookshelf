@@ -375,6 +375,7 @@ Per-book notes, ratings or read-status · in-book search · accounts, multiplaye
 | 2026-10-04 | Film grain moved into WebGL: one full-screen quad drawn last with per-pixel noise reseeded each frame (alpha ~8.5%), replacing the CSS layer | Owner: "make sure there is film grain" — the CSS overlay blend all but vanished on the near-white room and couldn't be verified in canvas captures. Visual check still pending |
 | 2026-10-04 | Pushed `main` to `origin` (github.com/kino6052/bookshelf) on request | Owner: "push to gh" (overrides §0.8 "never push") |
 | 2026-10-29 | Added html books (format `html`). Hume's Enquiry replaces its epub with an annotated html copy in which every paragraph and note is folded to a one-to-two-sentence summary, opening on the summaries | Owner asked for the Enquiry as a widget with each paragraph collapsible into a concise summary, summaries first, replacing the epub |
+| 2026-11-03 | Added Schopenhauer's The Wisdom of Life (Saunders, PG #10741) to 05-kant-and-after as a second annotated html book, in the Hume format: every paragraph and note folded to a one-sentence summary | Owner asked for it "in the same format as Hume" |
 
 ### Blockers
 *(none)*

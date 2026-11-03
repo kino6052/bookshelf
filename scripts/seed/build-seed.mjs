@@ -28,6 +28,8 @@ const SEEDS = [
   { shelf: '04-empiricists', file: 'Hume - An Enquiry Concerning Human Understanding.html', pg: 9662, src: 'pg9662-images-3.epub', kind: 'annotated', work: 'An Enquiry Concerning Human Understanding', by: 'David Hume' },
   { shelf: '05-kant-and-after', file: 'Kant - The Critique of Pure Reason.epub', pg: 4280, src: 'pg4280-images-3.epub', kind: 'copy', work: 'The Critique of Pure Reason', by: 'Immanuel Kant, tr. J. M. D. Meiklejohn' },
   { shelf: '05-kant-and-after', file: 'Kant - Fundamental Principles of the Metaphysic of Morals.pdf', pg: 5682, src: 'pg5682.txt', kind: 'pdf', work: 'Fundamental Principles of the Metaphysic of Morals', by: 'Immanuel Kant, tr. Thomas Kingsmill Abbott', startAt: 'PREFACE', title: 'Fundamental Principles of the Metaphysic of Morals', author: 'Immanuel Kant' },
+  // Annotated by hand (a summary per paragraph), so the file in books/ is the source and is never rebuilt.
+  { shelf: '05-kant-and-after', file: 'Schopenhauer - The Wisdom of Life.html', pg: 10741, src: 'pg10741.txt', kind: 'annotated', work: 'The Wisdom of Life (Aphorismen zur Lebensweisheit)', by: 'Arthur Schopenhauer, tr. T. Bailey Saunders' },
   { shelf: '06-everything-else', file: 'Tolstoy - War and Peace.txt', pg: 2600, src: 'pg2600.txt', kind: 'copy', work: 'War and Peace', by: 'Leo Tolstoy, tr. Louise and Aylmer Maude' },
   { shelf: '06-everything-else', file: 'Austen - Pride and Prejudice.epub', pg: 1342, src: 'pg1342.epub', kind: 'copy', work: 'Pride and Prejudice', by: 'Jane Austen' },
 ]
