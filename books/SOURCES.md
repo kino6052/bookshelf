@@ -32,3 +32,9 @@ This file is ignored by the scanner (files directly in `books/` are never books)
 |---|---|---|---|
 | `04-empiricists/IEP - Internet Encyclopedia of Philosophy.url` | https://iep.utm.edu/ | link only (no content copied) | embeddable: no `X-Frame-Options` or CSP `frame-ancestors` when checked on 2026-10-04 → `embed: iframe` |
 | `06-everything-else/SEP - Stanford Encyclopedia of Philosophy.url` | https://plato.stanford.edu/ | link only (no content copied) | embeddable: no `X-Frame-Options` or CSP `frame-ancestors` when checked on 2026-10-04 → `embed: iframe` |
+
+## Owner-supplied books
+
+| File | Work | Author | Source | Notes |
+|---|---|---|---|---|
+| `06-everything-else/М. Ильин - 100 000 почему.html` | 100 000 почему | М. Ильин (И. Я. Маршак) | Scan from the ImWerden library (М.: Детская литература, 1960), supplied by the owner | Text extracted from the scan's OCR layer with `pdftotext` and wrapped as HTML; illustrations not included. Not part of the seed build. |
