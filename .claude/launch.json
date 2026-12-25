@@ -5,6 +5,7 @@
     { "name": "preview", "runtimeExecutable": "pnpm", "runtimeArgs": ["exec", "vite", "preview", "--host", "127.0.0.1", "--port", "4173", "--strictPort"], "port": 4173 },
     { "name": "preview-sub", "runtimeExecutable": "node", "runtimeArgs": ["scripts/serve-subpath.mjs"], "port": 4175 },
     { "name": "preview-e2e", "runtimeExecutable": "pnpm", "runtimeArgs": ["run", "preview:e2e"], "port": 4174 },
-    { "name": "dev-temp", "runtimeExecutable": "pnpm", "runtimeArgs": ["run", "dev:temp"], "port": 5175 }
+    { "name": "dev-temp", "runtimeExecutable": "pnpm", "runtimeArgs": ["run", "dev:temp"], "port": 5175 },
+    { "name": "dev-wsl", "runtimeExecutable": "wsl.exe", "runtimeArgs": ["-e", "bash", "-lc", "cd ~/repos/bookshelf && exec pnpm exec vite --host 127.0.0.1 --port 5190 --strictPort"], "port": 5190, "autoPort": false }
   ]
 }
